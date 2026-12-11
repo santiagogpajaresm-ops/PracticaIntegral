@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="shortcut icon" href="imagenes/tiendafavi.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="inde"><i class="fa-solid fa-spider"></i>Mundo Anime</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="tienda.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tienda.html">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contactos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="noticias.html">Noticas</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="row text-center p-3">
+                <div class="col">
+                    <H1>Nuestros Podructos</H1>
+                    <p>Explora en Nuestra tienda Online, Tenemos Figuras Importadas 100% Originales de Alta Calidad</p>
+                    <a href="https://es.aliexpress.com/" class="btn btn-outline-secondary""><i class="fa-solid fa-cart-flatbed-suitcase"></i>Mas informacion sobre envio</a>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <ul class="nav nav-tabs mb-5" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="home-tab" data-bs-toggle="tab"
+                            data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane"
+                            aria-selected="true" style="color: gold;"><i class="fa-solid fa-web-awesome"></i>
+                            Populares</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="profile-tab" data-bs-toggle="tab"
+                            data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane"
+                            aria-selected="false"><i class="fa-solid fa-circle-plus"></i> Mas Objetos</button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab"
+                        tabindex="0">
+                        <div class="row mb-5" id="articulos">
+                            <div class="col figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda1.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Funko Pop Dr .Doom</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/30.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda2.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Figura de Tanjiro</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/50.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col  figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda3.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Paquete de Cartas Yoguioh</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/130.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab"
+                        tabindex="0">
+                        <div class="row mb-4">
+                            <div class="col figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda9.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Figura de Bocchi</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/60.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda5.webp" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Conjunto de Cazador</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/150.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col  figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tieenda6.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Muñeca de Marin Kitagawa</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/100.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col  figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda7.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Peluche de Rei</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/20.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col  figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda4.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>figura Nino Nakano</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/180.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                                <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col  figura m-2">
+                                <div class="card" style="width: 22rem;">
+                                    <img src="imagenes/tienda8.jpg" class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><strong>Funko Pop Kirito</strong></h5>
+                                        <p class="card-text">Some quick example text to build on the card title and make
+                                            up the bulk of the card’s content.</p>
+                                        <div class="precio">
+                                            <p style="color: green;"><strong>S/80.00</strong></p>
+                                            <div>
+                                                <span class="d-inline-block" tabindex="0" data-bs-toggle="tooltip"
+                                                    data-bs-title="Disabled tooltip">
+                                                    <button class="btn btn-primary p-1" type="button"><i
+                                                            class="fa-regular fa-circle-question"></i></button>
+                                                </span>
+                                               <button type="button" class="btn btn-outline-secondary p-1" data-bs-toggle="popover"
+                                                    data-bs-placement="right" data-bs-custom-class="custom-popover"
+                                                    data-bs-title="Custom popover"
+                                                    data-bs-content="This popover is themed via CSS variables.">
+                                                    <a href="https://es.aliexpress.com/" style="text-decoration: none; color: gray;">Obtener</a>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="pie">
+            <p>Mundo Anime-Derechos Reservados Copyright @nsayt</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
